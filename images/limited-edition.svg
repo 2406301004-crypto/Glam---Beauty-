@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <linearGradient id="bgL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a0812"/>
+      <stop offset="100%" stop-color="#0d0d0d"/>
+    </linearGradient>
+    <linearGradient id="gL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9A84C"/>
+      <stop offset="50%" stop-color="#E8D48B"/>
+      <stop offset="100%" stop-color="#C9A84C"/>
+    </linearGradient>
+    <linearGradient id="rose" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B2252"/>
+      <stop offset="50%" stop-color="#B76E79"/>
+      <stop offset="100%" stop-color="#6B2B3A"/>
+    </linearGradient>
+    <radialGradient id="glL" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="rgba(183,110,121,0.15)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <filter id="sL"><feDropShadow dx="0" dy="10" stdDeviation="20" flood-color="#000" flood-opacity="0.5"/></filter>
+  </defs>
+  <rect width="400" height="500" fill="url(#bgL)"/>
+  <ellipse cx="200" cy="250" rx="160" ry="160" fill="url(#glL)"/>
+  <!-- Gift box -->
+  <rect x="120" y="200" width="160" height="150" rx="4" fill="#111" filter="url(#sL)"/>
+  <rect x="122" y="202" width="156" height="146" rx="3" fill="#1a1a1a"/>
+  <rect x="122" y="202" width="156" height="146" rx="3" fill="none" stroke="url(#gL)" stroke-width="1.5"/>
+  <!-- Lid -->
+  <rect x="115" y="170" width="170" height="35" rx="4" fill="#1a1a1a" stroke="url(#gL)" stroke-width="1"/>
+  <!-- Gold ribbon vertical -->
+  <rect x="192" y="170" width="16" height="180" fill="url(#gL)" opacity="0.3"/>
+  <!-- Gold ribbon horizontal -->
+  <rect x="115" y="182" width="170" height="12" fill="url(#gL)" opacity="0.3"/>
+  <!-- Bow -->
+  <ellipse cx="190" cy="172" rx="20" ry="12" fill="url(#gL)" opacity="0.6"/>
+  <ellipse cx="210" cy="172" rx="20" ry="12" fill="url(#gL)" opacity="0.5"/>
+  <circle cx="200" cy="172" r="6" fill="url(#gL)"/>
+  <!-- Products peeking out -->
+  <rect x="148" y="210" width="24" height="70" rx="3" fill="url(#rose)" opacity="0.7"/>
+  <rect x="180" y="220" width="20" height="55" rx="10" fill="#D4737A" opacity="0.5"/>
+  <rect x="210" y="215" width="28" height="65" rx="3" fill="#4B0F1A" opacity="0.6"/>
+  <!-- Sparkles -->
+  <circle cx="145" cy="240" r="1.5" fill="rgba(232,212,139,0.3)"/>
+  <circle cx="255" cy="280" r="2" fill="rgba(232,212,139,0.25)"/>
+  <circle cx="170" cy="310" r="1" fill="rgba(232,212,139,0.2)"/>
+  <circle cx="230" cy="230" r="1.5" fill="rgba(232,212,139,0.3)"/>
+  <!-- "LIMITED" text hint -->
+  <rect x="155" y="365" width="90" height="3" rx="1" fill="url(#gL)" opacity="0.4"/>
+  <rect x="170" y="372" width="60" height="2" rx="1" fill="url(#gL)" opacity="0.25"/>
+</svg>

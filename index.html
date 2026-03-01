@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glam Beauty — Own Your Glam | Luxury Makeup</title>
+    <meta name="description" content="Glam Beauty — Luxury beauty for confident women. Discover our signature collection of premium makeup crafted to captivate and empower.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════ NAVBAR ═══════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-glam">Glam</span>
+                <span class="logo-beauty">Beauty</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="#limited">Limited Edition</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-icon-btn" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                </button>
+                <button class="nav-icon-btn" aria-label="Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════ HERO SECTION ═══════════════════════════════ -->
+    <section class="hero" id="hero">
+        <div class="hero-spotlight"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-subtitle anim-fade-up">✦ LUXURY BEAUTY HOUSE ✦</p>
+                <h1 class="hero-title anim-fade-up">
+                    <span class="shimmer-text">Glam Beauty</span>
+                </h1>
+                <p class="hero-tagline anim-fade-up">Own Your Glam</p>
+                <p class="hero-desc anim-fade-up">Luxury beauty for confident women.</p>
+                <div class="hero-cta anim-fade-up">
+                    <a href="#collection" class="btn btn-gold">Shop Now</a>
+                    <a href="#collection" class="btn btn-outline">Discover Collection</a>
+                </div>
+            </div>
+            <div class="hero-visual anim-fade-up">
+                <div class="hero-img-glow"></div>
+                <img src="images/hero-product.svg" alt="Glam Beauty Signature Lipstick" class="hero-product-img floating-anim" id="heroProductImg">
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ SIGNATURE COLLECTION ═══════════════════════════════ -->
+    <section class="collection" id="collection">
+        <div class="section-container">
+            <div class="section-header anim-fade-up">
+                <p class="section-label">✦ THE COLLECTION ✦</p>
+                <h2 class="section-title shimmer-text">Signature Collection</h2>
+                <p class="section-subtitle">Curated for the bold. Designed for the iconic.</p>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card anim-fade-up">
+                    <div class="product-badge">Bestseller</div>
+                    <div class="product-img-wrap">
+                        <img src="images/product-1.svg" alt="Velvet Matte Lip" class="product-img">
+                        <div class="product-glow"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Velvet Matte Lip</h3>
+                        <p class="product-desc">Ultra-rich pigment in a velvety matte finish.</p>
+                        <div class="product-price">₹2,499</div>
+                        <a href="product.html" class="btn btn-gold-sm">View Details</a>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card anim-fade-up">
+                    <div class="product-badge">New</div>
+                    <div class="product-img-wrap">
+                        <img src="images/product-2.svg" alt="Luxe Glow Highlighter" class="product-img">
+                        <div class="product-glow"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Luxe Glow Highlighter</h3>
+                        <p class="product-desc">Radiant champagne shimmer for a goddess glow.</p>
+                        <div class="product-price">₹2,999</div>
+                        <a href="product.html" class="btn btn-gold-sm">View Details</a>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card anim-fade-up">
+                    <div class="product-img-wrap">
+                        <img src="images/product-3.svg" alt="Silk Foundation" class="product-img">
+                        <div class="product-glow"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Silk Velvet Foundation</h3>
+                        <p class="product-desc">Flawless full coverage. Weightless luxury feel.</p>
+                        <div class="product-price">₹3,499</div>
+                        <a href="product.html" class="btn btn-gold-sm">View Details</a>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card anim-fade-up">
+                    <div class="product-badge hot">Hot</div>
+                    <div class="product-img-wrap">
+                        <img src="images/product-4.svg" alt="Smoky Eye Palette" class="product-img">
+                        <div class="product-glow"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Smoky Eye Palette</h3>
+                        <p class="product-desc">12 sultry shades. One unforgettable look.</p>
+                        <div class="product-price">₹3,999</div>
+                        <a href="product.html" class="btn btn-gold-sm">View Details</a>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="product-card anim-fade-up">
+                    <div class="product-img-wrap">
+                        <img src="images/product-5.svg" alt="Satin Lip Gloss" class="product-img">
+                        <div class="product-glow"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Satin Lip Gloss</h3>
+                        <p class="product-desc">High-shine finish. Non-sticky. Pure indulgence.</p>
+                        <div class="product-price">₹1,999</div>
+                        <a href="product.html" class="btn btn-gold-sm">View Details</a>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-card anim-fade-up">
+                    <div class="product-badge">Exclusive</div>
+                    <div class="product-img-wrap">
+                        <img src="images/product-6.svg" alt="Rose Gold Blush Duo" class="product-img">
+                        <div class="product-glow"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Rose Gold Blush Duo</h3>
+                        <p class="product-desc">Sculpt. Define. Glow. Two perfect shades in one.</p>
+                        <div class="product-price">₹2,799</div>
+                        <a href="product.html" class="btn btn-gold-sm">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ WHY CHOOSE US ═══════════════════════════════ -->
+    <section class="why-us" id="why-us">
+        <div class="section-container">
+            <div class="section-header anim-fade-up">
+                <p class="section-label">✦ THE PROMISE ✦</p>
+                <h2 class="section-title shimmer-text">Why Glam Beauty</h2>
+                <p class="section-subtitle">Crafted with precision. Powered by purpose.</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card anim-fade-up">
+                    <div class="why-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    </div>
+                    <h3>Cruelty-Free</h3>
+                    <p>Never tested on animals. Always tested on standards.</p>
+                </div>
+                <div class="gold-divider-v anim-fade-up"></div>
+                <div class="why-card anim-fade-up">
+                    <div class="why-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4"/><path d="M12 2a10 10 0 100 20 10 10 0 000-20z"/></svg>
+                    </div>
+                    <h3>Dermatologist Tested</h3>
+                    <p>Approved by experts. Trusted by thousands.</p>
+                </div>
+                <div class="gold-divider-v anim-fade-up"></div>
+                <div class="why-card anim-fade-up">
+                    <div class="why-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <h3>Long-Lasting Formula</h3>
+                    <p>12–24 hour wear. Zero touch-ups needed.</p>
+                </div>
+                <div class="gold-divider-v anim-fade-up"></div>
+                <div class="why-card anim-fade-up">
+                    <div class="why-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>
+                    </div>
+                    <h3>Premium Packaging</h3>
+                    <p>Luxury unboxing. Matte finish. Gold embossed.</p>
+                </div>
+                <div class="gold-divider-v anim-fade-up"></div>
+                <div class="why-card anim-fade-up">
+                    <div class="why-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <h3>High Pigment Payoff</h3>
+                    <p>Bold color. One stroke. Maximum impact.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ REVIEWS ═══════════════════════════════ -->
+    <section class="reviews" id="reviews">
+        <div class="section-container">
+            <div class="section-header anim-fade-up">
+                <p class="section-label">✦ GLAM VOICES ✦</p>
+                <h2 class="section-title shimmer-text">What They Say</h2>
+            </div>
+            <div class="reviews-slider" id="reviewsSlider">
+                <div class="review-card anim-fade-up active">
+                    <div class="review-stars">★★★★★</div>
+                    <blockquote class="review-quote">"Glam Beauty changed my entire makeup game. The pigment is unreal, and the packaging makes you feel like royalty."</blockquote>
+                    <div class="review-author">
+                        <div class="review-avatar">A</div>
+                        <div>
+                            <p class="review-name">Ananya Sharma</p>
+                            <p class="review-role">Beauty Influencer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card anim-fade-up">
+                    <div class="review-stars">★★★★★</div>
+                    <blockquote class="review-quote">"I've tried luxury brands worldwide. Glam Beauty stands shoulder to shoulder with the best. Obsessed!"</blockquote>
+                    <div class="review-author">
+                        <div class="review-avatar">P</div>
+                        <div>
+                            <p class="review-name">Priya Kapoor</p>
+                            <p class="review-role">Fashion Stylist</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card anim-fade-up">
+                    <div class="review-stars">★★★★★</div>
+                    <blockquote class="review-quote">"The Velvet Matte Lip is my holy grail. 16 hours of flawless wear. No transfer. Pure perfection."</blockquote>
+                    <div class="review-author">
+                        <div class="review-avatar">R</div>
+                        <div>
+                            <p class="review-name">Riya Mehta</p>
+                            <p class="review-role">Makeup Artist</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="reviews-dots" id="reviewsDots">
+                <button class="dot active" data-index="0" aria-label="Review 1"></button>
+                <button class="dot" data-index="1" aria-label="Review 2"></button>
+                <button class="dot" data-index="2" aria-label="Review 3"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ LIMITED EDITION ═══════════════════════════════ -->
+    <section class="limited" id="limited">
+        <div class="limited-spotlight"></div>
+        <div class="section-container">
+            <div class="limited-content anim-fade-up">
+                <div class="limited-text">
+                    <div class="limited-badge">★ LIMITED EDITION ★</div>
+                    <h2 class="limited-title shimmer-text">Midnight Rose Collection</h2>
+                    <p class="limited-desc">An exclusive capsule of deep rose tones and midnight metallics. Designed for the woman who dares to own the night.</p>
+                    <div class="countdown" id="countdown">
+                        <div class="countdown-item">
+                            <span class="countdown-num" id="cd-days">00</span>
+                            <span class="countdown-label">Days</span>
+                        </div>
+                        <div class="countdown-sep">:</div>
+                        <div class="countdown-item">
+                            <span class="countdown-num" id="cd-hours">00</span>
+                            <span class="countdown-label">Hours</span>
+                        </div>
+                        <div class="countdown-sep">:</div>
+                        <div class="countdown-item">
+                            <span class="countdown-num" id="cd-mins">00</span>
+                            <span class="countdown-label">Minutes</span>
+                        </div>
+                        <div class="countdown-sep">:</div>
+                        <div class="countdown-item">
+                            <span class="countdown-num" id="cd-secs">00</span>
+                            <span class="countdown-label">Seconds</span>
+                        </div>
+                    </div>
+                    <a href="product.html" class="btn btn-gold btn-lg">Own It Before It's Gone</a>
+                </div>
+                <div class="limited-visual">
+                    <div class="limited-img-glow"></div>
+                    <img src="images/limited-edition.svg" alt="Midnight Rose Collection" class="limited-img floating-anim">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ NEWSLETTER ═══════════════════════════════ -->
+    <section class="newsletter" id="newsletter">
+        <div class="section-container">
+            <div class="newsletter-content anim-fade-up">
+                <h2 class="section-title shimmer-text">Join the Glam List</h2>
+                <p class="section-subtitle">Be the first to know about new drops, exclusive offers, and VIP access.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required aria-label="Email address" class="newsletter-input">
+                    <button type="submit" class="btn btn-gold">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">
+                        <span class="logo-glam">Glam</span>
+                        <span class="logo-beauty">Beauty</span>
+                    </a>
+                    <p class="footer-tagline">Own Your Glam</p>
+                    <p class="footer-desc">Luxury beauty for confident women.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Shop</h4>
+                        <a href="#collection">Signature Collection</a>
+                        <a href="#limited">Limited Edition</a>
+                        <a href="product.html">Bestsellers</a>
+                        <a href="product.html">New Arrivals</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <a href="about.html">About Us</a>
+                        <a href="about.html">Our Story</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Press</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <a href="#">Contact Us</a>
+                        <a href="#">Shipping</a>
+                        <a href="#">Returns</a>
+                        <a href="#">FAQ</a>
+                    </div>
+                </div>
+            </div>
+            <div class="gold-divider"></div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Glam Beauty. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

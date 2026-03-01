@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10080e"/>
+      <stop offset="100%" stop-color="#0d0d0d"/>
+    </linearGradient>
+    <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9A84C"/>
+      <stop offset="50%" stop-color="#E8D48B"/>
+      <stop offset="100%" stop-color="#C9A84C"/>
+    </linearGradient>
+    <radialGradient id="gl4" cx="50%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="rgba(42,15,46,0.15)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <filter id="s4"><feDropShadow dx="0" dy="8" stdDeviation="15" flood-color="#000" flood-opacity="0.5"/></filter>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg4)"/>
+  <ellipse cx="200" cy="260" rx="140" ry="140" fill="url(#gl4)"/>
+  <!-- Palette case -->
+  <rect x="105" y="180" width="190" height="160" rx="6" fill="#1a1a1a" filter="url(#s4)"/>
+  <rect x="108" y="183" width="184" height="154" rx="5" fill="#222"/>
+  <!-- Gold border -->
+  <rect x="108" y="183" width="184" height="154" rx="5" fill="none" stroke="url(#g4)" stroke-width="1"/>
+  <!-- 12 eyeshadow pans (3x4 grid) -->
+  <circle cx="145" cy="220" r="16" fill="#2A0F2E"/>
+  <circle cx="183" cy="220" r="16" fill="#4B0F1A"/>
+  <circle cx="221" cy="220" r="16" fill="#1a1a2e"/>
+  <circle cx="259" cy="220" r="16" fill="#8B2252"/>
+  <circle cx="145" cy="260" r="16" fill="#C0392B"/>
+  <circle cx="183" cy="260" r="16" fill="#D4B896"/>
+  <circle cx="221" cy="260" r="16" fill="#3d1a2f"/>
+  <circle cx="259" cy="260" r="16" fill="#E8D48B"/>
+  <circle cx="145" cy="300" r="16" fill="#6B2B3A"/>
+  <circle cx="183" cy="300" r="16" fill="#2c1a1a"/>
+  <circle cx="221" cy="300" r="16" fill="#B76E79"/>
+  <circle cx="259" cy="300" r="16" fill="#1a0a15"/>
+  <!-- Shimmer highlights -->
+  <circle cx="140" cy="215" r="3" fill="rgba(255,255,255,0.08)"/>
+  <circle cx="178" cy="215" r="2.5" fill="rgba(255,255,255,0.06)"/>
+  <circle cx="253" cy="255" r="2" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="216" cy="255" r="2.5" fill="rgba(255,255,255,0.06)"/>
+  <!-- Logo line -->
+  <rect x="170" y="340" width="60" height="2" rx="1" fill="url(#g4)" opacity="0.5"/>
+</svg>

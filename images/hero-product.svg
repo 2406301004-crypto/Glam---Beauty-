@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a0a10"/>
+      <stop offset="100%" stop-color="#0d0d0d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9A84C"/>
+      <stop offset="50%" stop-color="#E8D48B"/>
+      <stop offset="100%" stop-color="#C9A84C"/>
+    </linearGradient>
+    <linearGradient id="tube" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3a0a15"/>
+      <stop offset="40%" stop-color="#6b1a2a"/>
+      <stop offset="60%" stop-color="#8b2252"/>
+      <stop offset="100%" stop-color="#4b0f1a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="rgba(201,168,76,0.12)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="10" stdDeviation="20" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <ellipse cx="200" cy="250" rx="160" ry="160" fill="url(#glow)"/>
+  <!-- Lipstick tube -->
+  <rect x="168" y="180" width="64" height="180" rx="4" fill="url(#tube)" filter="url(#shadow)"/>
+  <!-- Gold band -->
+  <rect x="165" y="250" width="70" height="8" rx="1" fill="url(#gold)"/>
+  <!-- Cap -->
+  <rect x="165" y="100" width="70" height="85" rx="4" fill="url(#gold)"/>
+  <rect x="170" y="105" width="60" height="75" rx="3" fill="#a88a3e" opacity="0.3"/>
+  <!-- Lipstick tip -->
+  <path d="M175 180 L200 145 L225 180 Z" fill="#8B2252"/>
+  <ellipse cx="200" cy="180" rx="28" ry="5" fill="#6b1a2a"/>
+  <!-- Highlight -->
+  <rect x="185" y="110" width="4" height="60" rx="2" fill="rgba(255,255,255,0.15)"/>
+  <rect x="185" y="260" width="4" height="80" rx="2" fill="rgba(255,255,255,0.08)"/>
+</svg>

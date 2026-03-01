@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velvet Matte Lip — Glam Beauty</title>
+    <meta name="description"
+        content="Indulge in ultra-rich pigment wrapped in a velvety matte finish. Designed to captivate. Created to empower.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-solid" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-glam">Glam</span>
+                <span class="logo-beauty">Beauty</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#collection">Collection</a></li>
+                <li><a href="product.html" class="active">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="index.html#limited">Limited Edition</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-icon-btn" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8" />
+                        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                    </svg>
+                </button>
+                <button class="nav-icon-btn" aria-label="Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <path d="M16 10a4 4 0 01-8 0" />
+                    </svg>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PRODUCT PAGE -->
+    <main class="product-page">
+        <div class="product-page-container">
+            <!-- PRODUCT GALLERY -->
+            <div class="product-gallery anim-fade-up">
+                <div class="gallery-main">
+                    <div class="gallery-main-img-wrap">
+                        <img src="images/product-1.svg" alt="Velvet Matte Lip" class="gallery-main-img"
+                            id="mainProductImg">
+                        <div class="gallery-zoom-lens" id="zoomLens"></div>
+                    </div>
+                </div>
+                <div class="gallery-thumbs">
+                    <button class="thumb active" data-img="images/product-1.svg">
+                        <img src="images/product-1.svg" alt="View 1">
+                    </button>
+                    <button class="thumb" data-img="images/product-2.svg">
+                        <img src="images/product-2.svg" alt="View 2">
+                    </button>
+                    <button class="thumb" data-img="images/product-3.svg">
+                        <img src="images/product-3.svg" alt="View 3">
+                    </button>
+                    <button class="thumb" data-img="images/product-4.svg">
+                        <img src="images/product-4.svg" alt="View 4">
+                    </button>
+                </div>
+            </div>
+
+            <!-- PRODUCT DETAILS -->
+            <div class="product-details anim-fade-up">
+                <p class="product-page-label">✦ SIGNATURE COLLECTION ✦</p>
+                <h1 class="product-page-title">Velvet Matte Lip</h1>
+                <p class="product-page-tagline">"Designed to captivate. Created to empower."</p>
+
+                <div class="product-page-rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="rating-count">(2,847 Reviews)</span>
+                </div>
+
+                <div class="product-page-price-block">
+                    <span class="product-page-price">₹2,499</span>
+                    <span class="product-page-mrp">₹3,499</span>
+                    <span class="product-page-discount">29% OFF</span>
+                </div>
+
+                <p class="product-page-desc">Indulge in ultra-rich pigment wrapped in a velvety matte finish. Our
+                    signature formula glides on effortlessly, delivering intense color payoff that lasts up to 16 hours.
+                    Infused with vitamin E and jojoba oil for a comfortable, cruelty-free wear.</p>
+
+                <div class="product-page-shades">
+                    <p class="shade-label">Select Shade:</p>
+                    <div class="shade-swatches">
+                        <button class="swatch active" style="background:#8B2252;" title="Midnight Rose"
+                            aria-label="Midnight Rose"></button>
+                        <button class="swatch" style="background:#C0392B;" title="Bold Crimson"
+                            aria-label="Bold Crimson"></button>
+                        <button class="swatch" style="background:#A0522D;" title="Nude Truffle"
+                            aria-label="Nude Truffle"></button>
+                        <button class="swatch" style="background:#D4737A;" title="Rose Petal"
+                            aria-label="Rose Petal"></button>
+                        <button class="swatch" style="background:#6B2B3A;" title="Deep Burgundy"
+                            aria-label="Deep Burgundy"></button>
+                    </div>
+                </div>
+
+                <ul class="product-page-features">
+                    <li>✦ Long Wear — Up to 16 Hours</li>
+                    <li>✦ Transfer-Proof & Smudge-Proof</li>
+                    <li>✦ High Pigment Concentration</li>
+                    <li>✦ Sweat & Water Resistant</li>
+                    <li>✦ Skin-Friendly Ingredients</li>
+                    <li>✦ Cruelty-Free & Vegan</li>
+                </ul>
+
+                <div class="product-page-actions">
+                    <div class="qty-selector">
+                        <button class="qty-btn" id="qtyMinus" aria-label="Decrease quantity">−</button>
+                        <span class="qty-num" id="qtyNum">1</span>
+                        <button class="qty-btn" id="qtyPlus" aria-label="Increase quantity">+</button>
+                    </div>
+                    <button class="btn btn-gold btn-lg" id="addToCart">Add to Cart</button>
+                    <button class="btn btn-outline" id="wishlist" aria-label="Add to wishlist">♡</button>
+                </div>
+
+                <!-- BUNDLE -->
+                <div class="product-bundle">
+                    <div class="bundle-badge">Bundle & Save</div>
+                    <p class="bundle-text">Get the <strong>Velvet Matte Lip + Satin Lip Gloss</strong> duo for just
+                        <strong>₹3,799</strong> <span class="bundle-save">(Save ₹699!)</span></p>
+                    <button class="btn btn-gold-sm">Add Bundle to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PACKAGING SECTION -->
+        <section class="packaging-section">
+            <div class="section-container">
+                <div class="section-header anim-fade-up">
+                    <p class="section-label">✦ THE EXPERIENCE ✦</p>
+                    <h2 class="section-title shimmer-text">Luxury Unboxing</h2>
+                </div>
+                <div class="packaging-grid anim-fade-up">
+                    <div class="packaging-card">
+                        <div class="packaging-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <rect x="2" y="7" width="20" height="14" rx="2" />
+                                <path d="M16 7V5a4 4 0 00-8 0v2" />
+                            </svg>
+                        </div>
+                        <h3>Matte Finish Box</h3>
+                        <p>Premium matte black exterior with soft-touch coating.</p>
+                    </div>
+                    <div class="packaging-card">
+                        <div class="packaging-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                            </svg>
+                        </div>
+                        <h3>Gold Embossed Logo</h3>
+                        <p>Foil-stamped brand mark in 24K gold finish.</p>
+                    </div>
+                    <div class="packaging-card">
+                        <div class="packaging-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+                            </svg>
+                        </div>
+                        <h3>Magnetic Closure</h3>
+                        <p>Satisfying magnetic snap-close mechanism.</p>
+                    </div>
+                    <div class="packaging-card">
+                        <div class="packaging-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                            </svg>
+                        </div>
+                        <h3>Luxury Unboxing</h3>
+                        <p>Tissue-wrapped with a personalized thank-you card.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">
+                        <span class="logo-glam">Glam</span>
+                        <span class="logo-beauty">Beauty</span>
+                    </a>
+                    <p class="footer-tagline">Own Your Glam</p>
+                    <p class="footer-desc">Luxury beauty for confident women.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Shop</h4>
+                        <a href="index.html#collection">Signature Collection</a>
+                        <a href="index.html#limited">Limited Edition</a>
+                        <a href="product.html">Bestsellers</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <a href="about.html">About Us</a>
+                        <a href="about.html">Our Story</a>
+                        <a href="#">Careers</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <a href="#">Contact Us</a>
+                        <a href="#">Shipping</a>
+                        <a href="#">Returns</a>
+                    </div>
+                </div>
+            </div>
+            <div class="gold-divider"></div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Glam Beauty. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.43z" />
+                            <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

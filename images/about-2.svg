@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400">
+  <defs>
+    <linearGradient id="bgA2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0a0d"/>
+      <stop offset="100%" stop-color="#0d0d0d"/>
+    </linearGradient>
+    <linearGradient id="gA2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9A84C"/>
+      <stop offset="50%" stop-color="#E8D48B"/>
+      <stop offset="100%" stop-color="#C9A84C"/>
+    </linearGradient>
+    <radialGradient id="glA2" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="rgba(75,15,26,0.12)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <filter id="sA2"><feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#000" flood-opacity="0.4"/></filter>
+  </defs>
+  <rect width="500" height="400" fill="url(#bgA2)"/>
+  <ellipse cx="250" cy="200" rx="180" ry="160" fill="url(#glA2)"/>
+  <!-- Lab / craftsmanship scene -->
+  <!-- Workstation -->
+  <rect x="80" y="220" width="340" height="6" rx="2" fill="#1a1a1a"/>
+  <!-- Formulation bottles -->
+  <rect x="120" y="140" width="30" height="80" rx="4" fill="#222" filter="url(#sA2)"/>
+  <rect x="118" y="130" width="34" height="15" rx="3" fill="url(#gA2)" opacity="0.6"/>
+  <rect x="125" y="155" width="20" height="50" rx="2" fill="#B76E79" opacity="0.3"/>
+  <rect x="170" y="160" width="25" height="60" rx="3" fill="#222" filter="url(#sA2)"/>
+  <rect x="168" y="152" width="29" height="12" rx="2" fill="url(#gA2)" opacity="0.5"/>
+  <rect x="175" y="172" width="15" height="35" rx="2" fill="#D4B896" opacity="0.25"/>
+  <!-- Dropper -->
+  <rect x="230" y="130" width="12" height="90" rx="2" fill="#1a1a1a" filter="url(#sA2)"/>
+  <rect x="226" y="120" width="20" height="16" rx="4" fill="url(#gA2)" opacity="0.6"/>
+  <circle cx="236" cy="220" r="4" fill="#C9A84C" opacity="0.3"/>
+  <!-- Open palette being created -->
+  <rect x="280" y="170" width="100" height="50" rx="3" fill="#1a1a1a" filter="url(#sA2)"/>
+  <rect x="283" y="173" width="94" height="44" rx="2" fill="none" stroke="url(#gA2)" stroke-width="0.6"/>
+  <circle cx="303" cy="195" r="8" fill="#8B2252" opacity="0.7"/>
+  <circle cx="325" cy="195" r="8" fill="#4B0F1A" opacity="0.7"/>
+  <circle cx="347" cy="195" r="8" fill="#E8D48B" opacity="0.6"/>
+  <circle cx="369" cy="195" r="8" fill="#2A0F2E" opacity="0.7"/>
+  <!-- Gold accent lines -->
+  <line x1="100" y1="260" x2="400" y2="260" stroke="url(#gA2)" stroke-width="0.5" opacity="0.3"/>
+  <!-- Small sparkle details -->
+  <circle cx="150" cy="150" r="1" fill="rgba(232,212,139,0.3)"/>
+  <circle cx="350" cy="175" r="1.2" fill="rgba(232,212,139,0.25)"/>
+</svg>

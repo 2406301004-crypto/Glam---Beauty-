@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#120a10"/>
+      <stop offset="100%" stop-color="#0d0d0d"/>
+    </linearGradient>
+    <linearGradient id="g6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9A84C"/>
+      <stop offset="50%" stop-color="#E8D48B"/>
+      <stop offset="100%" stop-color="#C9A84C"/>
+    </linearGradient>
+    <radialGradient id="blush1" cx="35%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#E8D48B"/>
+      <stop offset="60%" stop-color="#B76E79"/>
+      <stop offset="100%" stop-color="#8B2252"/>
+    </radialGradient>
+    <radialGradient id="blush2" cx="65%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#D4B896"/>
+      <stop offset="60%" stop-color="#C9A84C"/>
+      <stop offset="100%" stop-color="#a88a3e"/>
+    </radialGradient>
+    <radialGradient id="gl6" cx="50%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="rgba(183,110,121,0.12)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <filter id="s6"><feDropShadow dx="0" dy="8" stdDeviation="15" flood-color="#000" flood-opacity="0.5"/></filter>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg6)"/>
+  <ellipse cx="200" cy="260" rx="140" ry="140" fill="url(#gl6)"/>
+  <!-- Compact case -->
+  <rect x="115" y="210" width="170" height="120" rx="8" fill="#1a1a1a" filter="url(#s6)"/>
+  <rect x="118" y="213" width="164" height="114" rx="6" fill="#222"/>
+  <rect x="118" y="213" width="164" height="114" rx="6" fill="none" stroke="url(#g6)" stroke-width="1"/>
+  <!-- Divider -->
+  <line x1="200" y1="220" x2="200" y2="320" stroke="url(#g6)" stroke-width="0.8"/>
+  <!-- Blush pan left -->
+  <ellipse cx="158" cy="268" rx="32" ry="38" fill="url(#blush1)"/>
+  <!-- Blush pan right -->
+  <ellipse cx="242" cy="268" rx="32" ry="38" fill="url(#blush2)"/>
+  <!-- Shimmer dots -->
+  <circle cx="150" cy="260" r="1.5" fill="rgba(255,255,255,0.12)"/>
+  <circle cx="165" cy="275" r="1" fill="rgba(255,255,255,0.08)"/>
+  <circle cx="240" cy="255" r="1.2" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="250" cy="270" r="1.5" fill="rgba(255,255,255,0.08)"/>
+  <!-- Logo -->
+  <rect x="170" y="335" width="60" height="2" rx="1" fill="url(#g6)" opacity="0.4"/>
+</svg>

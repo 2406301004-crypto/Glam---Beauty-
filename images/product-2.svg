@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140e10"/>
+      <stop offset="100%" stop-color="#0d0d0d"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9A84C"/>
+      <stop offset="50%" stop-color="#E8D48B"/>
+      <stop offset="100%" stop-color="#C9A84C"/>
+    </linearGradient>
+    <radialGradient id="shimmer" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E8D48B"/>
+      <stop offset="40%" stop-color="#D4B896"/>
+      <stop offset="100%" stop-color="#B76E79"/>
+    </radialGradient>
+    <radialGradient id="gl2" cx="50%" cy="45%" r="40%">
+      <stop offset="0%" stop-color="rgba(183,110,121,0.12)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <filter id="s2"><feDropShadow dx="0" dy="8" stdDeviation="15" flood-color="#000" flood-opacity="0.5"/></filter>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg2)"/>
+  <ellipse cx="200" cy="260" rx="140" ry="140" fill="url(#gl2)"/>
+  <!-- Compact case bottom -->
+  <ellipse cx="200" cy="300" rx="90" ry="20" fill="#1a1a1a" filter="url(#s2)"/>
+  <rect x="110" y="270" width="180" height="30" rx="2" fill="#1a1a1a"/>
+  <ellipse cx="200" cy="270" rx="90" ry="20" fill="#222"/>
+  <!-- Highlighter surface -->
+  <ellipse cx="200" cy="260" rx="80" ry="16" fill="url(#shimmer)"/>
+  <!-- Gold rim -->
+  <ellipse cx="200" cy="260" rx="82" ry="17" fill="none" stroke="url(#g2)" stroke-width="2"/>
+  <!-- Cap (tilted open) -->
+  <rect x="115" y="140" width="170" height="12" rx="2" fill="#1a1a1a" transform="rotate(-10, 200, 146)"/>
+  <rect x="120" y="128" width="160" height="14" rx="2" fill="#222" transform="rotate(-10, 200, 135)"/>
+  <!-- Gold logo on cap -->
+  <rect x="175" y="130" width="50" height="3" rx="1" fill="url(#g2)" transform="rotate(-10, 200, 131)"/>
+  <!-- Sparkles -->
+  <circle cx="180" cy="255" r="1.5" fill="rgba(255,255,255,0.6)"/>
+  <circle cx="210" cy="258" r="1" fill="rgba(255,255,255,0.4)"/>
+  <circle cx="195" cy="250" r="1.2" fill="rgba(255,255,255,0.5)"/>
+  <circle cx="220" cy="252" r="0.8" fill="rgba(255,255,255,0.3)"/>
+</svg>
